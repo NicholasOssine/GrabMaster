@@ -11,12 +11,14 @@ let settings = { ...DEFAULTS };
 
 chrome.storage.sync.get(DEFAULTS, (storedSettings) => {
   settings = storedSettings;
+  check();
 });
 
 chrome.storage.onChanged.addListener((storageChanges) => {
   for (const changedKey of Object.keys(storageChanges)) {
     settings[changedKey] = storageChanges[changedKey].newValue;
   }
+  check();
 });
 
 function parseTimeControl(cardElement) {
