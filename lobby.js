@@ -80,7 +80,9 @@ function tryAccept(challenges) {
   }
 }
 
-setInterval(() => {
+function check() {
   if (location.pathname === "/lobby" && settings.enabled)
     tryAccept(readChallenges());
-}, 1000);
+}
+
+setInterval(check, 1000);
