@@ -100,4 +100,7 @@ function check() {
   tryAccept(readChallenges());
 }
 
-setInterval(check, 1000);
+new MutationObserver(check).observe(document.body, {
+  childList: true,
+  subtree: true,
+});
