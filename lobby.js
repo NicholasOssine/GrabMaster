@@ -70,19 +70,32 @@ function matchesSettings(challenge, userSettings) {
   return true;
 }
 
+let acceptedAt = 0;
+
 function tryAccept(challenges) {
   for (const challenge of challenges) {
     if (matchesSettings(challenge, settings)) {
       challenge.element.click();
-      chrome.storage.sync.set({ enabled: false });
+      acceptedAt = Date.now();
       return;
     }
   }
 }
 
 function check() {
-  if (location.pathname === "/lobby" && settings.enabled)
-    tryAccept(readChallenges());
+  if (!settings.enabled) return;
+
+  if (location.pathname !== "/lobby") {
+    if (acceptedAt !== 0) {
+      chrome.storage.sync.set({ enabled: false });
+      acceptedAt = 0;
+    }
+    return;
+  }
+
+  if (Date.now() - acceptedAt < 2000) return;
+
+  tryAccept(readChallenges());
 }
 
 setInterval(check, 1000);
