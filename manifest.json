@@ -5,6 +5,7 @@
   "description": "Automatically accept World Chess lobby challenges that match your chosen time control, opponent rating, and rated or casual preference.",
 
   "permissions": ["storage"],
+  "host_permissions": ["https://worldchess.com/*"],
 
   "action": {
     "default_popup": "popup.html",

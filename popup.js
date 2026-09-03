@@ -48,6 +48,13 @@ function showCounts() {
   }
 }
 
+function showLobbyHint() {
+  chrome.tabs.query({ url: "https://worldchess.com/lobby*" }, (tabs) => {
+    document.getElementById("lobbyHint").textContent =
+      tabs.length === 0 ? "Open the World Chess lobby in a tab" : "";
+  });
+}
+
 function showValidity() {
   const empty =
     document.querySelectorAll("#timeControls input:checked").length === 0;
@@ -112,3 +119,5 @@ for (const checkbox of document.querySelectorAll("#timeControls input"))
     showValidity();
     showCounts();
   });
+
+showLobbyHint();
