@@ -56,12 +56,19 @@ function showLobbyHint() {
 }
 
 function showValidity() {
-  const empty =
+  const noTimeControl =
     document.querySelectorAll("#timeControls input:checked").length === 0;
-  document.getElementById("go").disabled = empty && !enabled;
-  document.getElementById("warning").textContent = empty
-    ? "Select at least one time control"
-    : "";
+  const invertedRating =
+    Number(document.getElementById("minRating").value) >
+    Number(document.getElementById("maxRating").value);
+  const warning = document.getElementById("warning");
+
+  document.getElementById("go").disabled =
+    (noTimeControl || invertedRating) && !enabled;
+
+  if (noTimeControl) warning.textContent = "Select at least one time control";
+  else if (invertedRating) warning.textContent = "Min rating is above max";
+  else warning.textContent = "";
 }
 
 function showState() {
@@ -119,5 +126,8 @@ for (const checkbox of document.querySelectorAll("#timeControls input"))
     showValidity();
     showCounts();
   });
+
+for (const input of document.querySelectorAll('input[type="number"]'))
+  input.addEventListener("input", showValidity);
 
 showLobbyHint();
