@@ -65,7 +65,7 @@ button {
   cursor: pointer;
 }
 
-#timeControls .option {
+.chips .option {
   display: inline-block;
   margin: 0 4px 4px 0;
 }
@@ -82,12 +82,12 @@ button:disabled {
   cursor: default;
 }
 
-#timeControls input {
+.chips input {
   position: absolute;
   opacity: 0;
 }
 
-#timeControls label {
+.chips label {
   display: inline-block;
   padding: 3px 8px;
   margin-right: 0;
@@ -95,13 +95,13 @@ button:disabled {
   cursor: pointer;
 }
 
-#timeControls input:checked + label {
+.chips input:checked + label {
   background: #7aa2f7;
   color: #12131a;
   border-color: #7aa2f7;
 }
 
-#timeControls label:hover {
+.chips label:hover {
   border-color: #7aa2f7;
 }
 
