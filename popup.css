@@ -108,3 +108,7 @@ button:disabled {
 #timeControls .count {
   color: #6b7076;
 }
+
+button.stop {
+  background: #f7768e;
+}

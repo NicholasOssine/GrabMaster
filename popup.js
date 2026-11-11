@@ -77,6 +77,7 @@ function showState() {
   document.getElementById("go").textContent = enabled
     ? "Stop"
     : "Start accepting";
+  document.getElementById("go").className = enabled ? "stop" : "";
   showValidity();
 }
 
