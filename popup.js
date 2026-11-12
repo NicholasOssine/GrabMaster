@@ -8,11 +8,7 @@ const VALID_TIME_CONTROLS = {
 
 const DEFAULTS = {
   enabled: false,
-  timeControls: [
-    ...VALID_TIME_CONTROLS.Bullet,
-    ...VALID_TIME_CONTROLS.Blitz,
-    ...VALID_TIME_CONTROLS.Rapid,
-  ],
+  timeControls: [...VALID_TIME_CONTROLS.Blitz],
   gameType: "any",
   minRating: 1400,
   maxRating: 1800,
