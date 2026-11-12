@@ -116,3 +116,7 @@ button.stop {
 #timeControls summary:hover {
   color: #e6e6e6;
 }
+
+.between {
+  margin: 0 6px;
+}
