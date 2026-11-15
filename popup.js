@@ -44,10 +44,11 @@ function showCounts() {
   }
 }
 
-function showLobbyHint() {
+let lobbyMissing = false;
+function checkLobbyTab() {
   chrome.tabs.query({ url: "https://worldchess.com/lobby*" }, (tabs) => {
-    document.getElementById("lobbyHint").textContent =
-      tabs.length === 0 ? "Open the World Chess lobby in a tab" : "";
+    lobbyMissing = tabs.length === 0;
+    showValidity();
   });
 }
 
@@ -64,6 +65,8 @@ function showValidity() {
 
   if (noTimeControl) warning.textContent = "Select at least one time control";
   else if (invertedRating) warning.textContent = "Min rating is above max";
+  else if (lobbyMissing)
+    warning.textContent = "Open the World Chess lobby in a tab";
   else warning.textContent = "";
 }
 
@@ -127,4 +130,4 @@ for (const checkbox of document.querySelectorAll("#timeControls input"))
 for (const input of document.querySelectorAll('input[type="number"]'))
   input.addEventListener("input", showValidity);
 
-showLobbyHint();
+checkLobbyTab();
