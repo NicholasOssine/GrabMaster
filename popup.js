@@ -41,6 +41,8 @@ function showCounts() {
     if (checked === 0) count.textContent = "";
     else if (checked === total) count.textContent = "all";
     else count.textContent = `${checked} of ${total}`;
+
+    group.querySelector("summary").className = checked === 0 ? "" : "active";
   }
 }
 

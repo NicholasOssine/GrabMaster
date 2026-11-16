@@ -120,6 +120,10 @@ button.stop {
   background: #f7768e;
 }
 
+#timeControls summary.active {
+  color: #7aa2f7;
+}
+
 #timeControls summary:hover {
   color: #e6e6e6;
 }
