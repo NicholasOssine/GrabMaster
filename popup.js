@@ -38,7 +38,7 @@ function showCounts() {
     const total = group.querySelectorAll("input").length;
     const count = group.querySelector(".count");
 
-    if (checked === 0) count.textContent = "none";
+    if (checked === 0) count.textContent = "";
     else if (checked === total) count.textContent = "all";
     else count.textContent = `${checked} of ${total}`;
   }
