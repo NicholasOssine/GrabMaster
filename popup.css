@@ -1,9 +1,13 @@
+:root {
+  color-scheme: dark;
+}
+
 body {
   width: 300px;
   margin: 0;
   padding: 14px;
-  background: #1e1f22;
-  color: #e6e6e6;
+  background: #101010;
+  color: #ffffff;
   font-family: system-ui, sans-serif;
   font-size: 13px;
 }
@@ -21,7 +25,7 @@ h1 {
 }
 
 .state {
-  color: #9aa0a6;
+  color: #8a8a8a;
   font-size: 11px;
 }
 
@@ -35,7 +39,7 @@ h1 {
 
 .section-title {
   margin: 0 0 6px;
-  color: #9aa0a6;
+  color: #8a8a8a;
   font-size: 11px;
 }
 
@@ -50,9 +54,9 @@ h1 {
 input[type="number"] {
   width: 52px;
   padding: 4px;
-  background: #1e1f22;
-  color: #e6e6e6;
-  border: 1px solid #3a3d43;
+  background: #1c1c1c;
+  color: #ffffff;
+  border: 1px solid #2e2e2e;
   font-family: inherit;
 }
 
@@ -70,7 +74,7 @@ button {
 
 #timeControls summary {
   margin-bottom: 4px;
-  color: #9aa0a6;
+  color: #8a8a8a;
   font-size: 11px;
   cursor: pointer;
 }
@@ -82,13 +86,13 @@ button {
 
 .warning {
   margin: 6px 0 0;
-  color: #f7768e;
+  color: #ff5c5c;
   font-size: 11px;
 }
 
 button:disabled {
-  background: #3a3d43;
-  color: #6b7076;
+  background: #1c1c1c;
+  color: #5e5e5e;
   cursor: default;
 }
 
@@ -101,7 +105,8 @@ button:disabled {
   display: inline-block;
   padding: 3px 8px;
   margin-right: 0;
-  border: 1px solid #3a3d43;
+  background: #1c1c1c;
+  border: 1px solid #2e2e2e;
   cursor: pointer;
 }
 
@@ -116,7 +121,7 @@ button:disabled {
 }
 
 #timeControls .count {
-  color: #6b7076;
+  color: #6b6b6b;
 }
 
 button.stop {
@@ -128,7 +133,7 @@ button.stop {
 }
 
 #timeControls summary:hover {
-  color: #e6e6e6;
+  color: #ffffff;
 }
 
 .between {
