@@ -64,12 +64,14 @@ function showValidity() {
 
   document.getElementById("go").disabled =
     (noTimeControl || invertedRating) && !enabled;
+  warning.className = "warning";
 
   if (noTimeControl) warning.textContent = "Select at least one time control";
   else if (invertedRating) warning.textContent = "Min rating is above max";
-  else if (lobbyMissing)
+  else if (lobbyMissing) {
     warning.textContent = "Open the World Chess lobby in a tab";
-  else warning.textContent = "";
+    warning.className = "warning hint";
+  } else warning.textContent = "";
 }
 
 function showState() {
