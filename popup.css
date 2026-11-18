@@ -4,6 +4,7 @@ body {
   padding: 14px;
   background: #1e1f22;
   color: #e6e6e6;
+  font-family: system-ui, sans-serif;
   font-size: 13px;
 }
 
@@ -52,6 +53,7 @@ input[type="number"] {
   background: #1e1f22;
   color: #e6e6e6;
   border: 1px solid #3a3d43;
+  font-family: inherit;
 }
 
 button {
@@ -63,6 +65,7 @@ button {
   border: none;
   font-size: 13px;
   cursor: pointer;
+  font-family: inherit;
 }
 
 #timeControls summary {
