@@ -1,5 +1,6 @@
 :root {
   color-scheme: dark;
+  accent-color: #bcfe00;
 }
 
 body {
@@ -64,8 +65,8 @@ button {
   width: 100%;
   padding: 8px;
   margin-top: 6px;
-  background: #7aa2f7;
-  color: #12131a;
+  background: #bcfe00;
+  color: #101010;
   border: none;
   font-size: 13px;
   cursor: pointer;
@@ -119,13 +120,13 @@ button:disabled {
 }
 
 .chips input:checked + label {
-  background: #7aa2f7;
-  color: #12131a;
-  border-color: #7aa2f7;
+  background: rgba(188, 254, 0, 0.15);
+  color: #bcfe00;
+  border-color: #bcfe00;
 }
 
 .chips label:hover {
-  border-color: #7aa2f7;
+  border-color: #bcfe00;
 }
 
 #timeControls .count {
@@ -137,7 +138,7 @@ button.stop {
 }
 
 #timeControls summary.active {
-  color: #7aa2f7;
+  color: #bcfe00;
 }
 
 #timeControls summary:hover {
