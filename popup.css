@@ -15,7 +15,7 @@ body {
 
 header {
   display: flex;
-  align-items: baseline;
+  align-items: center;
   justify-content: space-between;
   margin-bottom: 14px;
 }
@@ -26,12 +26,27 @@ h1 {
 }
 
 .state {
+  display: flex;
+  align-items: center;
+  gap: 5px;
   color: #8a8a8a;
   font-size: 11px;
 }
 
-.state.on {
-  color: #9ece6a;
+.state::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  background: #4a4a4a;
+  border-radius: 50%;
+}
+
+.state.on::before {
+  background: #48c0ff;
+}
+
+button.stop {
+  background: #48c0ff;
 }
 
 .section {
@@ -131,10 +146,6 @@ button:disabled {
 
 #timeControls .count {
   color: #6b6b6b;
-}
-
-button.stop {
-  background: #f7768e;
 }
 
 #timeControls summary.active {
