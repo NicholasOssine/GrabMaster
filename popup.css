@@ -93,9 +93,25 @@ button {
 }
 
 #timeControls summary {
+  display: flex;
+  align-items: center;
   margin-bottom: 4px;
   color: #8a8a8a;
   cursor: pointer;
+}
+
+#timeControls summary::after {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  transform: rotate(-45deg);
+  transition: transform 0.15s;
+}
+
+#timeControls details[open] summary::after {
+  transform: rotate(45deg);
 }
 
 .chips .option {
@@ -149,6 +165,8 @@ button:disabled {
 }
 
 #timeControls .count {
+  margin-left: auto;
+  margin-right: 8px;
   color: #6b6b6b;
 }
 
