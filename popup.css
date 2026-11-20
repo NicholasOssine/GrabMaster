@@ -73,6 +73,7 @@ input[type="number"] {
   background: #1c1c1c;
   color: #ffffff;
   border: 1px solid #2e2e2e;
+  border-radius: 4px;
   font-family: inherit;
 }
 
@@ -83,6 +84,7 @@ button {
   background: #bcfe00;
   color: #101010;
   border: none;
+  border-radius: 4px;
   font-size: 13px;
   cursor: pointer;
   font-family: inherit;
@@ -131,6 +133,7 @@ button:disabled {
   margin-right: 0;
   background: #1c1c1c;
   border: 1px solid #2e2e2e;
+  border-radius: 4px;
   cursor: pointer;
 }
 
