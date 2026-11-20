@@ -22,7 +22,7 @@ header {
 
 h1 {
   margin: 0;
-  font-size: 14px;
+  font-size: 16px;
 }
 
 .state {
@@ -56,7 +56,9 @@ button.stop {
 .section-title {
   margin: 0 0 6px;
   color: #8a8a8a;
-  font-size: 11px;
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
 }
 
 .option {
@@ -93,7 +95,6 @@ button {
 #timeControls summary {
   margin-bottom: 4px;
   color: #8a8a8a;
-  font-size: 11px;
   cursor: pointer;
 }
 
