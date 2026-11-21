@@ -36,12 +36,9 @@ function showCounts() {
   for (const group of document.querySelectorAll("#timeControls details")) {
     const checked = group.querySelectorAll("input:checked").length;
     const total = group.querySelectorAll("input").length;
-    const count = group.querySelector(".count");
 
-    if (checked === 0) count.textContent = "";
-    else if (checked === total) count.textContent = "all";
-    else count.textContent = `${checked} of ${total}`;
-
+    group.querySelector(".count").textContent =
+      checked === 0 ? "" : `${checked}/${total}`;
     group.querySelector("summary").className = checked === 0 ? "" : "active";
   }
 }
