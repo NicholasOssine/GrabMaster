@@ -129,3 +129,7 @@ The project was built incrementally in more than 80 small, single-purpose commit
 - GrabMaster reads the lobby's markup, so a World Chess redesign may require selector updates.
 - It accepts challenges and nothing more. It never analyses positions or plays moves.
 - This is an independent project, not affiliated with or endorsed by World Chess. Check the platform's terms before using automation with your account.
+
+## License
+
+Released under the [MIT License](LICENSE).
