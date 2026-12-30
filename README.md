@@ -8,6 +8,8 @@
 
 You define the opponent. GrabMaster takes the seat.
 
+**[Get it on the Chrome Web Store](https://chromewebstore.google.com/detail/grabmaster/lkeknhnckpcgockjbcgjnbgocanhihgg)**
+
 ![Manifest V3](https://img.shields.io/badge/Manifest-V3-7aa2f7)
 ![Vanilla JavaScript](https://img.shields.io/badge/JavaScript-vanilla-f7df1e)
 ![Zero dependencies](https://img.shields.io/badge/dependencies-0-brightgreen)
@@ -19,7 +21,7 @@ You define the opponent. GrabMaster takes the seat.
 
 ---
 
-A chess lobby is a live market: challenges appear without warning, and the good ones go to whoever clicks first. GrabMaster is a browser extension that turns that race into a declarative policy. Specify the time controls, rating band and game type you want, arm it, and it evaluates the [World Chess](https://worldchess.com) lobby each time the page changes, accepting the first challenge that qualifies.
+A chess lobby is a live market: challenges appear without warning, and the good ones go to whoever clicks first. World Chess has no opponent-rating filter of its own. GrabMaster is a published browser extension that adds one, and turns that race into a declarative policy. Specify the time controls, rating band and game type you want, arm it, and it evaluates the [World Chess](https://worldchess.com) lobby each time the page changes, accepting the first challenge that qualifies.
 
 ## Highlights
 
@@ -81,7 +83,9 @@ flowchart LR
 
 ## Installation
 
-GrabMaster runs straight from source in Chrome and other Chromium-based browsers.
+**Recommended:** install GrabMaster from the [Chrome Web Store](https://chromewebstore.google.com/detail/grabmaster/lkeknhnckpcgockjbcgjnbgocanhihgg).
+
+**From source:** it also runs unpacked in Chrome and other Chromium-based browsers, with nothing to build.
 
 ```sh
 git clone https://github.com/NicholasOssine/GrabMaster.git
